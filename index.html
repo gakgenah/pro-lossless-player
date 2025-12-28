@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ultimate Lossless Player</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/music-metadata-browser/dist/music-metadata-browser.min.js"></script>
+</head>
+<body>
+
+<div class="app">
+
+  <!-- PLAYER -->
+  <div class="player">
+    <img id="cover" src="https://i.imgur.com/8Km9tLL.jpg">
+
+    <h2 id="title">No Track</h2>
+    <p id="artist">Unknown Artist</p>
+    <p id="album">Unknown Album</p>
+
+    <div id="hires" class="badge">LOSSLESS</div>
+
+    <input type="range" id="progress" value="0">
+
+    <div class="controls">
+      <button id="prev">⏮</button>
+      <button id="play">▶</button>
+      <button id="next">⏭</button>
+    </div>
+
+    <canvas id="visualizer"></canvas>
+  </div>
+
+  <!-- PANEL -->
+  <div class="panel">
+
+    <h3>Playlist</h3>
+    <input type="file" id="files" multiple accept=".flac,.wav,.aiff,.alac,.mp3">
+    <ul id="playlist"></ul>
+
+    <h3>Equalizer (10-Band)</h3>
+    <select id="preset">
+      <option value="flat">Flat</option>
+      <option value="rock">Rock</option>
+      <option value="pop">Pop</option>
+      <option value="jazz">Jazz</option>
+      <option value="edm">EDM</option>
+      <option value="bass">Bass Boost</option>
+    </select>
+    <div class="eq" id="eq"></div>
+
+    <h3>Audio Settings</h3>
+    <label>ReplayGain</label>
+    <select id="replaygain">
+      <option value="off">Off</option>
+      <option value="track">Track</option>
+    </select>
+
+    <label>Crossfade (sec)</label>
+    <input type="range" id="crossfade" min="0" max="12" value="0">
+
+    <label>Visualizer</label>
+    <select id="vizMode">
+      <option value="spectrum">Spectrum</option>
+      <option value="waveform">Waveform</option>
+    </select>
+
+  </div>
+</div>
+
+<audio id="audio"></audio>
+<script src="script.js"></script>
+</body>
+</html>

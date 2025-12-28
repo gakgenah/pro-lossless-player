@@ -1,0 +1,93 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #121212;
+  color: white;
+  font-family: Segoe UI, sans-serif;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+/* PLAYER */
+.player {
+  width: 40%;
+  padding: 30px;
+  background: linear-gradient(180deg,#1db954,#121212);
+  text-align: center;
+}
+
+.player img {
+  width: 80%;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,.8);
+}
+
+.badge {
+  margin: 6px auto;
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 20px;
+  background: linear-gradient(135deg,#00f260,#0575e6);
+  color: black;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.controls button {
+  background: #1db954;
+  border: none;
+  width: 50px;
+  height: 50px;
+  margin: 8px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+#progress {
+  width: 100%;
+  margin: 10px 0;
+}
+
+canvas {
+  width: 100%;
+  height: 80px;
+}
+
+/* PANEL */
+.panel {
+  width: 60%;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+#playlist li {
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#playlist li:hover {
+  background: #1db954;
+  color: black;
+}
+
+.eq {
+  display: flex;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.eq input {
+  writing-mode: bt-lr;
+  -webkit-appearance: slider-vertical;
+  height: 140px;
+}
+.eq label {
+  text-align: center;
+  font-size: 12px;
+}
